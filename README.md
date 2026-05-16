@@ -1,70 +1,46 @@
-# Getting Started with Create React App
+# RepoMedic
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**AI-Powered Technical Debt Diagnosis & Modernization Copilot**
 
-## Available Scripts
+Built with IBM Bob for the IBM Bob Hackathon 2026.
 
-In the project directory, you can run:
+## What is RepoMedic?
 
-### `npm start`
+RepoMedic helps engineering teams turn technical debt into action. Using IBM Bob's repository-aware understanding, it:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+1. **Diagnoses** — Scans codebases to find dangerous technical debt hotspots
+2. **Prioritizes** — Ranks issues by severity, impact, and fix effort
+3. **Plans** — Generates safe modernization plans with file order and edge cases
+4. **Modernizes** — Helps implement refactors with updated tests and docs
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## How IBM Bob Was Used
 
-### `npm test`
+- **Ask Mode** — Analyzed repository structure, identified 12 security vulnerabilities, found duplicated logic across 3 files, mapped 7 architecture violations, and ranked priority fixes
+- **Plan Mode** — Created a 5-step modernization plan with file dependencies, edge cases, and test requirements
+- **Code Mode** — Implemented pricing service refactor, generated 21-test suite, created documentation, and built this dashboard
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Repositories
 
-### `npm run build`
+- **RepoMedic Dashboard**: This repo
+- **Sample Analyzed Repo**: https://github.com/anishbellamkonda01/messy-ecommerce-api (includes bob_sessions folder with all exported task reports)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## How to Run
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```bash
+git clone https://github.com/anishbellamkonda01/repomedic.git
+cd repomedic
+npm install
+npm start
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Open http://localhost:3000
 
-### `npm run eject`
+## Tech Stack
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- React.js (frontend dashboard)
+- Tailwind CSS (styling)
+- IBM Bob (AI analysis engine - Ask, Plan, Code modes)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## License
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+MIT
